@@ -1,0 +1,9 @@
+{
+  "name": "九龙湖 · 体育分区链接核对",
+  "load_zones": "all",
+  "parts": [
+    {"zone": "体育馆", "file": "../../.runtime/sports/asset.blend", "collection": "03A 九龙湖体育馆 · 630686644"},
+    {"zone": "梅园田径场", "file": "../../.runtime/sports/asset.blend", "collection": "03B 梅园田径场 · 630436323 + 817128624"},
+    {"zone": "广场", "file": "../../.runtime/sports/asset.blend", "collection": "03C 体育馆广场 · 铺装与灯柱"}
+  ]
+}
