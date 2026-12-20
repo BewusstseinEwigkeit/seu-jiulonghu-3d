@@ -1,0 +1,1220 @@
+{
+  "host": {
+    "system": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "cores": 24,
+    "threads": 24,
+    "ram_gib": 31.43,
+    "available_gib": 8.857,
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "driver": "592.01",
+      "total_mib": 8151,
+      "free_mib": 4274,
+      "utilization_percent": 12,
+      "temperature_c": 58
+    },
+    "disks_free_gib": {
+      "C:\\": 48.755,
+      "D:\\": 142.945,
+      "E:\\": 595.795
+    },
+    "state_free_gib": 48.755,
+    "blender": "Blender 5.3.0",
+    "python": "3.12.0"
+  },
+  "blender": {
+    "version": "5.3.0",
+    "version_hash": "02f0899d78e3",
+    "worker_python": "3.13.13",
+    "factory_backend": "NONE",
+    "devices": {
+      "CUDA": [
+        "NVIDIA GeForce RTX 5060 Laptop GPU"
+      ],
+      "OPTIX": [
+        "NVIDIA GeForce RTX 5060 Laptop GPU"
+      ]
+    },
+    "cycles": true
+  },
+  "budget": {
+    "threads": 12,
+    "max_heavy_jobs": 1,
+    "reserve_ram_gib": 5,
+    "reserve_vram_mib": 2048,
+    "reserve_disk_gib": 10,
+    "emergency_ram_gib": 2,
+    "emergency_vram_mib": 512,
+    "emergency_disk_gib": 3,
+    "max_preview_frames": 4,
+    "max_preview_width": 1280,
+    "max_preview_samples": 16,
+    "review_growth_percent": 25,
+    "warn_texture_edge": 4096,
+    "warn_texture_mib": 1024,
+    "warn_mesh_triangles": 2000000,
+    "warn_objects": 30000,
+    "warn_subdivision": 3,
+    "warn_modifier_count": 8,
+    "warn_file_mib": 512,
+    "warn_instances_triangles": 120000000,
+    "max_still_edge": 4096,
+    "max_still_samples": 256
+  },
+  "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6",
+  "artifacts": [
+    {
+      "relative": "scenes/李文正图书馆·南阶.blend",
+      "bytes": 68726155,
+      "sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "relative": "scenes/测试场.blend",
+      "bytes": 113924,
+      "sha256": "8368fdef49665880d95264872cd6e5f3832ff7776346c5aaa5ad4b4b0c7f3533"
+    },
+    {
+      "relative": "验收/测试渲染.png",
+      "bytes": 432594,
+      "sha256": "ea960381213d6284ea5746e6c3fdbbee25873e7e200dc487ae30d692b985f8d3",
+      "size": [
+        800,
+        450
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·树影.png",
+      "bytes": 6023892,
+      "sha256": "657085d7338150329caf64764397db3196fd63d0e298282faab0b2545ce9998c",
+      "size": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·暮阶.png",
+      "bytes": 5330811,
+      "sha256": "94ffee0e0c39472bfdcbecea30041e6d4075408fca4d45466b9d8dd4c3ba4206",
+      "size": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·正阶.png",
+      "bytes": 5122836,
+      "sha256": "855d174f138e43544e266f65ef7df9e7fe3f581bd06888c102a824c656904c06",
+      "size": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·仰望.png",
+      "bytes": 4994721,
+      "sha256": "149c30d82e5dbe81be85d33659b9c5537c6b4fa250a915720416fbb89cfe194e",
+      "size": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·檐下.png",
+      "bytes": 5343368,
+      "sha256": "b6578c6aadbb48378a89420e1049c593d7b25dd6594d73f2821477864f05ffbd",
+      "size": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·雨读.png",
+      "bytes": 5332383,
+      "sha256": "65266cbb22cf3bd9e25b3bec2ea089e6ebe2f592b69f96d8dd736b3a39de6d97",
+      "size": [
+        2400,
+        1600
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·晴阶.png",
+      "bytes": 979323,
+      "sha256": "a7ebb71ee8c7cc26a832397e199098577686ac682f63adaf465ded9e63fd6102",
+      "size": [
+        720,
+        960
+      ]
+    },
+    {
+      "relative": "../李文正图书馆·映门.png",
+      "bytes": 4862029,
+      "sha256": "1be614e14e52dc529e269215b310f20a5f7aef0c3fdf42fd81f7eadfba6b4633",
+      "size": [
+        1680,
+        2240
+      ]
+    }
+  ],
+  "stills": [
+    {
+      "name": "树影",
+      "camera": "中庭",
+      "scene": "01  南阶 · 横幅",
+      "frame": 1,
+      "size": [
+        2400,
+        1600
+      ],
+      "samples": 80,
+      "backend": "OPTIX",
+      "denoiser": "SCENE",
+      "seconds": 26.3873,
+      "load_s": 0.6339,
+      "runtime": {
+        "worker_s": 30.172,
+        "threads": 12,
+        "samples": 199,
+        "peak_rss_mib": 5051.5,
+        "min_free_ram_gib": 4.148,
+        "card_measure": "NVML",
+        "card_start_mib": 3923,
+        "card_peak_mib": 5386,
+        "card_delta_mib": 1463
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 3.97,
+        "vram_budget_mib": 2160,
+        "disk_budget_gib": 38.69,
+        "estimated_process_gib": 3.407,
+        "estimated_card_delta_mib": 1595,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "657085d7338150329caf64764397db3196fd63d0e298282faab0b2545ce9998c",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "暮阶",
+      "camera": "中庭",
+      "scene": "01  南阶 · 横幅",
+      "frame": 4,
+      "size": [
+        2400,
+        1600
+      ],
+      "samples": 128,
+      "backend": "OPTIX",
+      "denoiser": "OPTIX",
+      "seconds": 46.6428,
+      "load_s": 0.5799,
+      "runtime": {
+        "worker_s": 50.781,
+        "threads": 12,
+        "samples": 334,
+        "peak_rss_mib": 2522.7,
+        "min_free_ram_gib": 5.956,
+        "card_measure": "NVML",
+        "card_start_mib": 3716,
+        "card_peak_mib": 5968,
+        "card_delta_mib": 2252
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 3.47,
+        "vram_budget_mib": 2387,
+        "disk_budget_gib": 40.23,
+        "estimated_process_gib": 3.212,
+        "estimated_card_delta_mib": 2277,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "94ffee0e0c39472bfdcbecea30041e6d4075408fca4d45466b9d8dd4c3ba4206",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "正阶",
+      "camera": "正阶",
+      "scene": "01  南阶 · 横幅",
+      "frame": 2,
+      "size": [
+        2400,
+        1600
+      ],
+      "samples": 80,
+      "backend": "OPTIX",
+      "denoiser": "SCENE",
+      "seconds": 23.2217,
+      "load_s": 0.5924,
+      "runtime": {
+        "worker_s": 27.031,
+        "threads": 12,
+        "samples": 178,
+        "peak_rss_mib": 4975.7,
+        "min_free_ram_gib": 4.121,
+        "card_measure": "NVML",
+        "card_start_mib": 3973,
+        "card_peak_mib": 5360,
+        "card_delta_mib": 1387
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 3.92,
+        "vram_budget_mib": 2130,
+        "disk_budget_gib": 38.66,
+        "estimated_process_gib": 3.407,
+        "estimated_card_delta_mib": 1595,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "855d174f138e43544e266f65ef7df9e7fe3f581bd06888c102a824c656904c06",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "仰望",
+      "camera": "仰望",
+      "scene": "01  南阶 · 横幅",
+      "frame": 3,
+      "size": [
+        2400,
+        1600
+      ],
+      "samples": 80,
+      "backend": "OPTIX",
+      "denoiser": "SCENE",
+      "seconds": 23.9211,
+      "load_s": 0.5916,
+      "runtime": {
+        "worker_s": 27.703,
+        "threads": 12,
+        "samples": 182,
+        "peak_rss_mib": 5168.1,
+        "min_free_ram_gib": 3.855,
+        "card_measure": "NVML",
+        "card_start_mib": 3919,
+        "card_peak_mib": 5353,
+        "card_delta_mib": 1434
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 3.98,
+        "vram_budget_mib": 2184,
+        "disk_budget_gib": 38.65,
+        "estimated_process_gib": 3.407,
+        "estimated_card_delta_mib": 1595,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "149c30d82e5dbe81be85d33659b9c5537c6b4fa250a915720416fbb89cfe194e",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "檐下",
+      "camera": "雨读",
+      "scene": "01  南阶 · 横幅",
+      "frame": 1,
+      "size": [
+        2400,
+        1600
+      ],
+      "samples": 128,
+      "backend": "OPTIX",
+      "denoiser": "OPTIX",
+      "seconds": 35.5687,
+      "load_s": 0.583,
+      "runtime": {
+        "worker_s": 39.844,
+        "threads": 12,
+        "samples": 262,
+        "peak_rss_mib": 2331.9,
+        "min_free_ram_gib": 5.878,
+        "card_measure": "NVML",
+        "card_start_mib": 3637,
+        "card_peak_mib": 5827,
+        "card_delta_mib": 2190
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 3.34,
+        "vram_budget_mib": 2466,
+        "disk_budget_gib": 40.17,
+        "estimated_process_gib": 3.212,
+        "estimated_card_delta_mib": 2277,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "b6578c6aadbb48378a89420e1049c593d7b25dd6594d73f2821477864f05ffbd",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "雨读",
+      "camera": "雨读",
+      "scene": "01  南阶 · 横幅",
+      "frame": 4,
+      "size": [
+        2400,
+        1600
+      ],
+      "samples": 80,
+      "backend": "OPTIX",
+      "denoiser": "SCENE",
+      "seconds": 37.602,
+      "load_s": 0.6483,
+      "runtime": {
+        "worker_s": 41.407,
+        "threads": 12,
+        "samples": 273,
+        "peak_rss_mib": 5141.3,
+        "min_free_ram_gib": 3.927,
+        "card_measure": "NVML",
+        "card_start_mib": 3884,
+        "card_peak_mib": 5414,
+        "card_delta_mib": 1530
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 4.04,
+        "vram_budget_mib": 2219,
+        "disk_budget_gib": 38.68,
+        "estimated_process_gib": 3.407,
+        "estimated_card_delta_mib": 1595,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "65266cbb22cf3bd9e25b3bec2ea089e6ebe2f592b69f96d8dd736b3a39de6d97",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "晴阶",
+      "camera": "映门",
+      "scene": "01  南阶 · 横幅",
+      "frame": 1,
+      "size": [
+        720,
+        960
+      ],
+      "samples": 24,
+      "backend": "OPTIX",
+      "denoiser": "OPTIX",
+      "seconds": 3.5747,
+      "load_s": 0.579,
+      "runtime": {
+        "worker_s": 7.61,
+        "threads": 12,
+        "samples": 50,
+        "peak_rss_mib": 2265.9,
+        "min_free_ram_gib": 5.499,
+        "card_measure": "NVML",
+        "card_start_mib": 4199,
+        "card_peak_mib": 5473,
+        "card_delta_mib": 1274
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 2.68,
+        "vram_budget_mib": 1904,
+        "disk_budget_gib": 40.2,
+        "estimated_process_gib": 2.555,
+        "estimated_card_delta_mib": 1643,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "a7ebb71ee8c7cc26a832397e199098577686ac682f63adaf465ded9e63fd6102",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    },
+    {
+      "name": "映门",
+      "camera": "映门",
+      "scene": "02  映门 · 竖幅",
+      "frame": 4,
+      "size": [
+        1680,
+        2240
+      ],
+      "samples": 80,
+      "backend": "OPTIX",
+      "denoiser": "SCENE",
+      "seconds": 41.78,
+      "load_s": 1.0023,
+      "runtime": {
+        "worker_s": 46.156,
+        "threads": 12,
+        "samples": 304,
+        "peak_rss_mib": 5313.6,
+        "min_free_ram_gib": 3.727,
+        "card_measure": "NVML",
+        "card_start_mib": 3888,
+        "card_peak_mib": 5424,
+        "card_delta_mib": 1536
+      },
+      "budget_at_launch": {
+        "ram_budget_gib": 3.97,
+        "vram_budget_mib": 2217,
+        "disk_budget_gib": 38.67,
+        "estimated_process_gib": 3.4,
+        "estimated_card_delta_mib": 1588,
+        "estimated_disk_gib": 0.2,
+        "errors": []
+      },
+      "sha256": "1be614e14e52dc529e269215b310f20a5f7aef0c3fdf42fd81f7eadfba6b4633",
+      "blend_sha256": "4d56564454df13bf0acfe8440b4319ab4fdbcbea7dd6dbed7144e1bd7af065b6"
+    }
+  ],
+  "clean_reopen": {
+    "load_s": 0.6102,
+    "audit_s": 0.836,
+    "runtime": {
+      "worker_s": 3.344,
+      "threads": 12,
+      "samples": 22,
+      "peak_rss_mib": 959.3,
+      "min_free_ram_gib": 8.014,
+      "card_measure": "NVML",
+      "card_start_mib": 3885,
+      "card_peak_mib": 3948,
+      "card_delta_mib": 63
+    },
+    "metrics": {
+      "vertices": 774791,
+      "faces": 465422,
+      "unique_triangles": 662684,
+      "placed_triangles": 7976667,
+      "placed_faces": 6201879,
+      "mesh_placements": 9042,
+      "collection_instances": 0,
+      "objects": 9127,
+      "scene_objects": 9127,
+      "meshes": 421,
+      "materials": 63,
+      "cameras": 7,
+      "lights": 58,
+      "shared_meshes": 252,
+      "linked_reuses": 8640,
+      "duplicate_meshes": 0,
+      "duplicate_triangles": 0,
+      "orphan_blocks": 0,
+      "textures": 21,
+      "max_texture_edge": 4096,
+      "texture_mib": 332.0,
+      "modifiers": 0,
+      "heavy_modifiers": 0,
+      "uncached_simulations": 0,
+      "unverified_caches": 0,
+      "hair_count": 0,
+      "particle_count": 0,
+      "external_files": 0,
+      "viewport_placements": 9043,
+      "viewport_faces": 6218265,
+      "viewport_triangles": 8005835,
+      "file_bytes": 68726155
+    }
+  },
+  "sources": [],
+  "scenes": [
+    {
+      "name": "01  南阶 · 横幅",
+      "frame": 1,
+      "camera": "中庭",
+      "markers": [
+        [
+          1,
+          "中庭"
+        ],
+        [
+          2,
+          "正阶"
+        ],
+        [
+          3,
+          "仰望"
+        ],
+        [
+          4,
+          "雨读"
+        ]
+      ],
+      "dimensions": [
+        2400,
+        1600
+      ],
+      "layer_sources": [
+        "01  南阶 · 横幅"
+      ]
+    },
+    {
+      "name": "02  映门 · 竖幅",
+      "frame": 4,
+      "camera": "映门",
+      "markers": [],
+      "dimensions": [
+        1680,
+        2240
+      ],
+      "layer_sources": [
+        "02  映门 · 竖幅"
+      ]
+    }
+  ],
+  "build_time_s": 3.368,
+  "reuse_hash_test": true,
+  "partition": {
+    "load_s": 0.2879,
+    "audit_s": 0.623,
+    "runtime": {
+      "worker_s": 3.5,
+      "threads": 12,
+      "samples": 23,
+      "peak_rss_mib": 408.1,
+      "min_free_ram_gib": 8.221,
+      "card_measure": "NVML",
+      "card_start_mib": 3619,
+      "card_peak_mib": 3648,
+      "card_delta_mib": 29
+    },
+    "metrics": {
+      "vertices": 130822,
+      "faces": 72098,
+      "unique_triangles": 144096,
+      "placed_triangles": 358784,
+      "placed_faces": 177464,
+      "mesh_placements": 2440,
+      "collection_instances": 0,
+      "objects": 2474,
+      "scene_objects": 2474,
+      "meshes": 159,
+      "materials": 49,
+      "cameras": 7,
+      "lights": 26,
+      "shared_meshes": 123,
+      "linked_reuses": 2281,
+      "duplicate_meshes": 0,
+      "duplicate_triangles": 0,
+      "orphan_blocks": 0,
+      "textures": 4,
+      "max_texture_edge": 4096,
+      "texture_mib": 76.0,
+      "modifiers": 0,
+      "heavy_modifiers": 0,
+      "uncached_simulations": 0,
+      "unverified_caches": 0,
+      "hair_count": 0,
+      "particle_count": 0,
+      "external_files": 1,
+      "viewport_placements": 2441,
+      "viewport_faces": 193850,
+      "viewport_triangles": 387952,
+      "file_bytes": 148999
+    }
+  },
+  "sample": {
+    "cpu": {
+      "load_s": 0.013,
+      "audit_s": 0.002,
+      "runtime": {
+        "worker_s": 2.922,
+        "threads": 12,
+        "samples": 19,
+        "peak_rss_mib": 558.9,
+        "min_free_ram_gib": 8.268,
+        "card_measure": "NVML",
+        "card_start_mib": 4030,
+        "card_peak_mib": 4031,
+        "card_delta_mib": 1
+      },
+      "metrics": {
+        "vertices": 220,
+        "faces": 219,
+        "unique_triangles": 430,
+        "placed_triangles": 82178,
+        "placed_faces": 41857,
+        "mesh_placements": 193,
+        "collection_instances": 0,
+        "objects": 196,
+        "scene_objects": 196,
+        "meshes": 2,
+        "materials": 2,
+        "cameras": 1,
+        "lights": 2,
+        "shared_meshes": 1,
+        "linked_reuses": 191,
+        "duplicate_meshes": 0,
+        "duplicate_triangles": 0,
+        "orphan_blocks": 0,
+        "textures": 0,
+        "max_texture_edge": 0,
+        "texture_mib": 0.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 193,
+        "viewport_faces": 41857,
+        "viewport_triangles": 82178,
+        "file_bytes": 113924
+      },
+      "seconds": 1.4017
+    },
+    "optix": {
+      "load_s": 0.013,
+      "audit_s": 0.002,
+      "runtime": {
+        "worker_s": 3.047,
+        "threads": 12,
+        "samples": 20,
+        "peak_rss_mib": 898.4,
+        "min_free_ram_gib": 8.013,
+        "card_measure": "NVML",
+        "card_start_mib": 3949,
+        "card_peak_mib": 4703,
+        "card_delta_mib": 754
+      },
+      "metrics": {
+        "vertices": 220,
+        "faces": 219,
+        "unique_triangles": 430,
+        "placed_triangles": 82178,
+        "placed_faces": 41857,
+        "mesh_placements": 193,
+        "collection_instances": 0,
+        "objects": 196,
+        "scene_objects": 196,
+        "meshes": 2,
+        "materials": 2,
+        "cameras": 1,
+        "lights": 2,
+        "shared_meshes": 1,
+        "linked_reuses": 191,
+        "duplicate_meshes": 0,
+        "duplicate_triangles": 0,
+        "orphan_blocks": 0,
+        "textures": 0,
+        "max_texture_edge": 0,
+        "texture_mib": 0.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 193,
+        "viewport_faces": 41857,
+        "viewport_triangles": 82178,
+        "file_bytes": 113924
+      },
+      "seconds": 1.2161
+    }
+  },
+  "optimization": {
+    "independent": {
+      "load_s": 0.0177,
+      "audit_s": 0.027,
+      "runtime": {
+        "worker_s": 1.671,
+        "threads": 12,
+        "samples": 11,
+        "peak_rss_mib": 225.2,
+        "min_free_ram_gib": 7.5,
+        "card_measure": "NVML",
+        "card_start_mib": 3970,
+        "card_peak_mib": 4002,
+        "card_delta_mib": 32
+      },
+      "metrics": {
+        "vertices": 41476,
+        "faces": 41857,
+        "unique_triangles": 82178,
+        "placed_triangles": 82178,
+        "placed_faces": 41857,
+        "mesh_placements": 193,
+        "collection_instances": 0,
+        "objects": 196,
+        "scene_objects": 196,
+        "meshes": 193,
+        "materials": 2,
+        "cameras": 1,
+        "lights": 2,
+        "shared_meshes": 0,
+        "linked_reuses": 0,
+        "duplicate_meshes": 191,
+        "duplicate_triangles": 81748,
+        "orphan_blocks": 0,
+        "textures": 0,
+        "max_texture_edge": 0,
+        "texture_mib": 0.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 193,
+        "viewport_faces": 41857,
+        "viewport_triangles": 82178,
+        "file_bytes": 169303
+      }
+    },
+    "shared": {
+      "load_s": 0.0109,
+      "audit_s": 0.002,
+      "runtime": {
+        "worker_s": 1.672,
+        "threads": 12,
+        "samples": 11,
+        "peak_rss_mib": 212.4,
+        "min_free_ram_gib": 7.459,
+        "card_measure": "NVML",
+        "card_start_mib": 3954,
+        "card_peak_mib": 3957,
+        "card_delta_mib": 3
+      },
+      "metrics": {
+        "vertices": 220,
+        "faces": 219,
+        "unique_triangles": 430,
+        "placed_triangles": 82178,
+        "placed_faces": 41857,
+        "mesh_placements": 193,
+        "collection_instances": 0,
+        "objects": 196,
+        "scene_objects": 196,
+        "meshes": 2,
+        "materials": 2,
+        "cameras": 1,
+        "lights": 2,
+        "shared_meshes": 1,
+        "linked_reuses": 191,
+        "duplicate_meshes": 0,
+        "duplicate_triangles": 0,
+        "orphan_blocks": 0,
+        "textures": 0,
+        "max_texture_edge": 0,
+        "texture_mib": 0.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 193,
+        "viewport_faces": 41857,
+        "viewport_triangles": 82178,
+        "file_bytes": 113924
+      }
+    },
+    "independent_shot": {
+      "load_s": 0.0208,
+      "audit_s": 0.025,
+      "runtime": {
+        "worker_s": 3.047,
+        "threads": 12,
+        "samples": 20,
+        "peak_rss_mib": 921.5,
+        "min_free_ram_gib": 6.751,
+        "card_measure": "NVML",
+        "card_start_mib": 3972,
+        "card_peak_mib": 4759,
+        "card_delta_mib": 787
+      },
+      "metrics": {
+        "vertices": 41476,
+        "faces": 41857,
+        "unique_triangles": 82178,
+        "placed_triangles": 82178,
+        "placed_faces": 41857,
+        "mesh_placements": 193,
+        "collection_instances": 0,
+        "objects": 196,
+        "scene_objects": 196,
+        "meshes": 193,
+        "materials": 2,
+        "cameras": 1,
+        "lights": 2,
+        "shared_meshes": 0,
+        "linked_reuses": 0,
+        "duplicate_meshes": 191,
+        "duplicate_triangles": 81748,
+        "orphan_blocks": 0,
+        "textures": 0,
+        "max_texture_edge": 0,
+        "texture_mib": 0.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 193,
+        "viewport_faces": 41857,
+        "viewport_triangles": 82178,
+        "file_bytes": 169303
+      },
+      "seconds": 1.3678
+    },
+    "shared_shot": {
+      "load_s": 0.0129,
+      "audit_s": 0.002,
+      "runtime": {
+        "worker_s": 2.968,
+        "threads": 12,
+        "samples": 19,
+        "peak_rss_mib": 898.0,
+        "min_free_ram_gib": 6.75,
+        "card_measure": "NVML",
+        "card_start_mib": 3957,
+        "card_peak_mib": 4726,
+        "card_delta_mib": 769
+      },
+      "metrics": {
+        "vertices": 220,
+        "faces": 219,
+        "unique_triangles": 430,
+        "placed_triangles": 82178,
+        "placed_faces": 41857,
+        "mesh_placements": 193,
+        "collection_instances": 0,
+        "objects": 196,
+        "scene_objects": 196,
+        "meshes": 2,
+        "materials": 2,
+        "cameras": 1,
+        "lights": 2,
+        "shared_meshes": 1,
+        "linked_reuses": 191,
+        "duplicate_meshes": 0,
+        "duplicate_triangles": 0,
+        "orphan_blocks": 0,
+        "textures": 0,
+        "max_texture_edge": 0,
+        "texture_mib": 0.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 193,
+        "viewport_faces": 41857,
+        "viewport_triangles": 82178,
+        "file_bytes": 113924
+      },
+      "seconds": 1.2063
+    },
+    "pixels": {
+      "mean": [
+        0.0009638888888888889,
+        0.0008611111111111111,
+        0.0011166666666666666
+      ],
+      "rms": [
+        0.03166666666666667,
+        0.029720924166878347,
+        0.03543381937578217
+      ],
+      "extrema": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "denoise_test": {
+    "scene": {
+      "load_s": 0.607,
+      "audit_s": 0.876,
+      "runtime": {
+        "worker_s": 9.437,
+        "threads": 12,
+        "samples": 62,
+        "peak_rss_mib": 2564.5,
+        "min_free_ram_gib": 6.209,
+        "card_measure": "NVML",
+        "card_start_mib": 3642,
+        "card_peak_mib": 4892,
+        "card_delta_mib": 1250
+      },
+      "metrics": {
+        "vertices": 774791,
+        "faces": 465422,
+        "unique_triangles": 662684,
+        "placed_triangles": 7976667,
+        "placed_faces": 6201879,
+        "mesh_placements": 9042,
+        "collection_instances": 0,
+        "objects": 9127,
+        "scene_objects": 9127,
+        "meshes": 421,
+        "materials": 63,
+        "cameras": 7,
+        "lights": 58,
+        "shared_meshes": 252,
+        "linked_reuses": 8640,
+        "duplicate_meshes": 0,
+        "duplicate_triangles": 0,
+        "orphan_blocks": 0,
+        "textures": 21,
+        "max_texture_edge": 4096,
+        "texture_mib": 332.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 9043,
+        "viewport_faces": 6218265,
+        "viewport_triangles": 8005835,
+        "file_bytes": 68726155
+      },
+      "seconds": 4.9622
+    },
+    "optix": {
+      "load_s": 0.5838,
+      "audit_s": 0.866,
+      "runtime": {
+        "worker_s": 7.297,
+        "threads": 12,
+        "samples": 48,
+        "peak_rss_mib": 2077.3,
+        "min_free_ram_gib": 6.461,
+        "card_measure": "NVML",
+        "card_start_mib": 3612,
+        "card_peak_mib": 5081,
+        "card_delta_mib": 1469
+      },
+      "metrics": {
+        "vertices": 774791,
+        "faces": 465422,
+        "unique_triangles": 662684,
+        "placed_triangles": 7976667,
+        "placed_faces": 6201879,
+        "mesh_placements": 9042,
+        "collection_instances": 0,
+        "objects": 9127,
+        "scene_objects": 9127,
+        "meshes": 421,
+        "materials": 63,
+        "cameras": 7,
+        "lights": 58,
+        "shared_meshes": 252,
+        "linked_reuses": 8640,
+        "duplicate_meshes": 0,
+        "duplicate_triangles": 0,
+        "orphan_blocks": 0,
+        "textures": 21,
+        "max_texture_edge": 4096,
+        "texture_mib": 332.0,
+        "modifiers": 0,
+        "heavy_modifiers": 0,
+        "uncached_simulations": 0,
+        "unverified_caches": 0,
+        "hair_count": 0,
+        "particle_count": 0,
+        "external_files": 0,
+        "viewport_placements": 9043,
+        "viewport_faces": 6218265,
+        "viewport_triangles": 8005835,
+        "file_bytes": 68726155
+      },
+      "seconds": 3.0995
+    },
+    "pixels": {
+      "mean": [
+        1.5161637369791667,
+        1.4160188802083333,
+        1.4488427734375
+      ],
+      "rms": [
+        2.456908904942855,
+        2.3038965803883213,
+        2.40327772325717
+      ],
+      "extrema": [
+        [
+          0,
+          51
+        ],
+        [
+          0,
+          51
+        ],
+        [
+          0,
+          58
+        ]
+      ]
+    }
+  },
+  "quality": {
+    "unit_tests": 7,
+    "real_blender_cases": [
+      "environment",
+      "independent",
+      "image_a",
+      "shared",
+      "reuse",
+      "image_b",
+      "partial",
+      "verify_failure",
+      "repair",
+      "reuse_frames",
+      "redo",
+      "approval",
+      "invalid",
+      "zone",
+      "link_failure",
+      "restored",
+      "optix_denoise",
+      "denoiser_device",
+      "multiview",
+      "by_scene",
+      "by_camera",
+      "missing_scene"
+    ],
+    "fixture_camera_pixels": {
+      "mean": [
+        7.277596646483466e-05,
+        0.00011644154634373545,
+        8.733115975780159e-05
+      ],
+      "rms": [
+        0.008530883099939575,
+        0.010790808419378756,
+        0.009345114218553007
+      ],
+      "extrema": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "prototype_camera_pixels": {
+      "mean": [
+        5.3076375191759806e-05,
+        2.6538187595879903e-05,
+        3.937924611001534e-05
+      ],
+      "rms": [
+        0.007285353470612103,
+        0.0051515228424107665,
+        0.006275288528029236
+      ],
+      "extrema": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "broken_frames": {
+      "missing": [
+        2
+      ],
+      "damaged": [
+        3
+      ]
+    },
+    "repaired_frames": [
+      2,
+      3
+    ],
+    "gallery": {
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1366,
+          768
+        ]
+      ],
+      "errors": [],
+      "network": []
+    }
+  },
+  "all_zones": {
+    "load_s": 2.1984,
+    "runtime": {
+      "worker_s": 7.734,
+      "threads": 12,
+      "samples": 51,
+      "peak_rss_mib": 967.5,
+      "min_free_ram_gib": 6.218,
+      "card_measure": "NVML",
+      "card_start_mib": 3998,
+      "card_peak_mib": 4060,
+      "card_delta_mib": 62
+    },
+    "metrics": {
+      "vertices": 774791,
+      "faces": 465422,
+      "unique_triangles": 662684,
+      "placed_triangles": 7976667,
+      "placed_faces": 6201879,
+      "mesh_placements": 9042,
+      "collection_instances": 0,
+      "objects": 9127,
+      "scene_objects": 9127,
+      "meshes": 421,
+      "materials": 63,
+      "cameras": 7,
+      "lights": 58,
+      "shared_meshes": 252,
+      "linked_reuses": 8640,
+      "duplicate_meshes": 0,
+      "duplicate_triangles": 0,
+      "orphan_blocks": 0,
+      "textures": 19,
+      "max_texture_edge": 4096,
+      "texture_mib": 268.0,
+      "modifiers": 0,
+      "heavy_modifiers": 0,
+      "uncached_simulations": 0,
+      "unverified_caches": 0,
+      "hair_count": 0,
+      "particle_count": 0,
+      "external_files": 1,
+      "viewport_placements": 9043,
+      "viewport_faces": 6218265,
+      "viewport_triangles": 8005835,
+      "file_bytes": 353386
+    }
+  }
+}

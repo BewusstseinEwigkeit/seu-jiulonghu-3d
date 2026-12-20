@@ -1,0 +1,17 @@
+{
+  "name": "南阶 · 构件检查",
+  "load_zones": ["门厅"],
+  "range": [1,4],
+  "camera": "雨读",
+  "parts": [
+    {"zone":"common", "file":"../scenes/李文正图书馆·南阶.blend","collection":"90 摄影机"},
+    {"zone":"门厅", "file":"../scenes/李文正图书馆·南阶.blend","collection":"05 入口门厅"},
+    {"zone":"门厅", "file":"../scenes/李文正图书馆·南阶.blend","collection":"03 三跨雨棚"},
+    {"zone":"门厅", "file":"../scenes/李文正图书馆·南阶.blend","collection":"06 门前绿化"},
+    {"zone":"建筑", "file":"../scenes/李文正图书馆·南阶.blend","collection":"01 柱廊与檐口"},
+    {"zone":"建筑", "file":"../scenes/李文正图书馆·南阶.blend","collection":"02 幕墙与阅览区"},
+    {"zone":"台阶", "file":"../scenes/李文正图书馆·南阶.blend","collection":"04 南阶与平台"},
+    {"zone":"树列", "file":"../scenes/李文正图书馆·南阶.blend","collection":"07 树列与侧畔"},
+    {"zone":"雨景", "file":"../scenes/李文正图书馆·南阶.blend","collection":"08 薄暮照明"}
+  ]
+}

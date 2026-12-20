@@ -1,0 +1,140 @@
+[
+  {
+    "name": "granite_tile_03_diff_4k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/granite_tile_03/granite_tile_03_diff_4k.jpg",
+    "size": 14718765,
+    "sha256": "beba3c0bf8a15c99d5e711ab21ce8573527f5e4ef38498a182cc785ce0c20596"
+  },
+  {
+    "name": "concrete_floor_02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+    "size": 776097,
+    "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5"
+  },
+  {
+    "name": "concrete_wall_006_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_006/concrete_wall_006_diff_1k.jpg",
+    "size": 769415,
+    "sha256": "fea247dd085cd05d8deb335234c834764d622029da351f8bcc8913935316bacd"
+  },
+  {
+    "name": "dirty_concrete_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_concrete/dirty_concrete_diff_1k.jpg",
+    "size": 666452,
+    "sha256": "322c588a5e883c27743c9555833ca3c4e95fbb20796a81559bb082a94569ce2c"
+  },
+  {
+    "name": "derelict_airfield_01_2k.hdr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/derelict_airfield_01_2k.hdr",
+    "size": 5729941,
+    "sha256": "20c60479d45941b0a873d590c27c96a2470633228c48b787b1ed1e96d85bac0d"
+  },
+  {
+    "name": "kloppenheim_06_2k.hdr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_06_2k.hdr",
+    "size": 5830386,
+    "sha256": "620cf7fd4b31e602ccb57da492efd43a38cd4b0858206d2475cb1d83a0efb08e"
+  },
+  {
+    "name": "tree_small_02_1k.blend",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/tree_small_02/tree_small_02_1k.blend",
+    "size": 63805841,
+    "sha256": "af3fef6da3eb97057d9d4d3c4281c5944696b8d518715deddd8500482d30b1bd"
+  },
+  {
+    "name": "shrub_04_1k.blend",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/shrub_04/shrub_04_1k.blend",
+    "size": 1550296,
+    "sha256": "ad93ddeadad90597b5a55997f6a4da1b6c4e6ba195f17895667d6acb73029038"
+  },
+  {
+    "name": "textures/tree_small_02_branch_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_branch_diff_1k.png",
+    "size": 1277270,
+    "sha256": "a93ce54213c4a98cd01cb5c5f7ab46b77defcd66e1dd082e6912f6e60632e630"
+  },
+  {
+    "name": "textures/tree_small_02_branch_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_branch_nor_gl_1k.png",
+    "size": 5754879,
+    "sha256": "0338a1400391893fdf6c6cbd1c22a573d6ab2300ad771d4916184bf206e1a671"
+  },
+  {
+    "name": "textures/tree_small_02_branch_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_branch_rough_1k.png",
+    "size": 421614,
+    "sha256": "f285a54d141f30e39c7741e84a813c5cbccd9e9ee397af687176213f77d3e9a5"
+  },
+  {
+    "name": "textures/tree_small_02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_diff_1k.jpg",
+    "size": 863246,
+    "sha256": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404"
+  },
+  {
+    "name": "textures/tree_small_02_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_alpha_1k.png",
+    "size": 264711,
+    "sha256": "4f143e2dda8a6a572f427ac378b92255d21761e4611de0d26e21816c01aa533b"
+  },
+  {
+    "name": "textures/tree_small_02_leaves_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_diff_1k.png",
+    "size": 2338424,
+    "sha256": "d3fc48522c76aa1f91076c6b86f302669822ebe4e2acabd67d42c4d57eaa5ba0"
+  },
+  {
+    "name": "textures/tree_small_02_leaves_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_nor_gl_1k.png",
+    "size": 4903387,
+    "sha256": "fa4ad390f2e68b745db8f568cad64c3272696c5e01312ae564795e37724d79b8"
+  },
+  {
+    "name": "textures/tree_small_02_leaves_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_rough_1k.png",
+    "size": 1043665,
+    "sha256": "f005213467e38bcb355b00c9a6eb9896b8d810ee885d5c7fa308d9f3326ef602"
+  },
+  {
+    "name": "textures/tree_small_02_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/tree_small_02/tree_small_02_nor_gl_1k.exr",
+    "size": 2462999,
+    "sha256": "cf999e30663267b55b6fab43ca97c1e96176bdc67268e6c25854d53f15267d64"
+  },
+  {
+    "name": "textures/tree_small_02_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/tree_small_02/tree_small_02_rough_1k.exr",
+    "size": 978557,
+    "sha256": "1ed5ad24397c065beb2b2d3521470730f24e957cbd5fb323ad3f9b6d267b4585"
+  },
+  {
+    "name": "textures/shrub_04_mask_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_04/shrub_04_mask_1k.png",
+    "size": 9682,
+    "sha256": "457e06ca26207e27021e8f252ba3e45a30ebdce0fbcf05d2843e28a9af75da90"
+  },
+  {
+    "name": "textures/shrub_04_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_04/shrub_04_alpha_1k.png",
+    "size": 42906,
+    "sha256": "6ddd60dcdbdcf55d7258ae747866f68f5acc9d88a7735c9eb05b02d6dec527e3"
+  },
+  {
+    "name": "textures/shrub_04_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/shrub_04/shrub_04_nor_gl_1k.exr",
+    "size": 957536,
+    "sha256": "a1ee2ffbb7dd8037f28296da720152cf52f6eff19d50c644f574d90e545f9d54"
+  },
+  {
+    "name": "textures/shrub_04_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_04/shrub_04_diff_1k.jpg",
+    "size": 373350,
+    "sha256": "0b0fa0a474753d13f3093858cea79d0de05da1e6a0c5d6e181cd351080980b6c"
+  },
+  {
+    "name": "textures/shrub_04_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/shrub_04/shrub_04_rough_1k.exr",
+    "size": 278598,
+    "sha256": "64318188b285deb71438a38203d1b517c274d6d73d63ac4dffd9a5bd2a1c84fd"
+  }
+]

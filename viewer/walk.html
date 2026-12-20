@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>李文正图书馆 · 东南大学九龙湖校区</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101917;color:#fffcf6;font:15px "Microsoft YaHei UI","PingFang SC",sans-serif;font-weight:400;user-select:none;-webkit-user-select:none}
+:root{--space:clamp(22px,3.2vw,68px);--gold:#f8e5bd}
+button,a{font:inherit;color:inherit;outline-offset:6px}button{cursor:pointer;letter-spacing:.06em;border:0;background:transparent;padding:8px 0;white-space:nowrap;text-shadow:inherit;position:relative}button:hover,button:focus-visible{color:#fff1d0}button::after{content:"";height:1px;position:absolute;bottom:1px;left:48%;right:48%;background:var(--gold);opacity:0;transition:.18s}button.active::after,button:hover::after{left:0;right:0;opacity:1}button.active{color:var(--gold);font-weight:600}
+canvas{display:block;width:100%;height:100%;cursor:grab;outline:none;touch-action:none}canvas:active{cursor:grabbing}
+#start{position:fixed;inset:0;background:linear-gradient(135deg,#14241e,#111b19 66%,#1b2d28);display:grid;place-content:center;text-align:center;z-index:10;transition:opacity .46s}
+#start h2{font:normal clamp(29px,4.1vw,56px) SimSun,serif;letter-spacing:.17em;margin:0 0 22px .17em}
+#start output{letter-spacing:.14em;font-size:14px;color:#dbc8a7;max-width:82vw;line-height:2}
+#meter{width:100%;height:1px;background:#ffffff27;margin:24px auto 0;overflow:hidden}
+#meter i{display:block;height:100%;background:#ebd7ab;width:0%;transition:width .38s}
+body[data-ready] #start{opacity:0;pointer-events:none}
+#ui{pointer-events:none;position:fixed;inset:0;background:linear-gradient(to bottom,rgba(7,12,12,.62),rgba(9,14,12,.14) 102px,transparent 152px,transparent calc(100% - 137px),rgba(7,10,9,.14) calc(100% - 94px),rgba(5,9,8,.72));text-shadow:0 1px 4px #0009;transition:opacity .28s}
+#ui button,#ui a,#ui nav,#ui aside{pointer-events:auto}.clean #ui,.clean #ui *{pointer-events:none;opacity:0}
+header,footer{left:var(--space);right:var(--space);position:absolute;display:flex;justify-content:space-between;align-items:center;gap:24px}
+header{top:max(env(safe-area-inset-top),clamp(20px,3.4vh,54px));align-items:flex-start}
+footer{bottom:max(env(safe-area-inset-bottom),clamp(18px,3.2vh,48px));align-items:end}
+h1,h2,p{margin:0}
+#brand{font:normal clamp(24px,2.12vw,36px) SimSun,"Songti SC",serif;letter-spacing:.092em}
+#brand small{font:400 11px/1.6 'Microsoft YaHei UI',sans-serif;display:block;letter-spacing:.21em;margin-top:8px;color:#fffefa}
+nav,.row{display:flex;align-items:center;gap:clamp(17px,1.85vw,38px)}
+nav{font-size:15px;font-weight:500}
+#drawer{border-left:1px solid #ffffff69;padding-left:clamp(17px,1.85vw,38px)}
+#drawer:after{display:none}
+#where{font:normal 23px/1.26 SimSun,serif;letter-spacing:.085em}
+#floors{display:flex;align-items:center;gap:13px;font:14px Arial,sans-serif;margin-top:6px}
+#floors button{min-width:18px;padding:6px 2px}
+#hint{position:absolute;left:50%;bottom:3px;transform:translateX(-50%);text-align:center;white-space:nowrap;color:#ffffffeb;font-size:13px;letter-spacing:.061em}
+#hint b{color:#fff;font-weight:600}
+#tools{font-size:13px;gap:17px}
+#osm{display:block;position:absolute;bottom:5px;right:var(--space);font:10px Arial,sans-serif;text-decoration:none;color:#ffffffb5}
+aside{overflow-y:auto;position:absolute;right:0;top:0;bottom:0;width:min(516px,100%);padding:32px var(--space) 65px 69px;pointer-events:auto;background:linear-gradient(90deg,transparent,#0b1616df 8%,#101b19f7 47%,#101a19fb);scrollbar-width:thin;scrollbar-color:#867b66 transparent}
+aside[hidden]{display:none}body.panel nav,body.panel #tools,body.panel #hint,body.panel #osm{visibility:hidden}
+aside h2{font:normal 27px/1.4 SimSun,serif;letter-spacing:.12em}
+aside .row{justify-content:space-between;margin-bottom:14px}
+aside h3{margin:23px 0 8px;color:#deca9f;font-size:12px;font-weight:500;letter-spacing:.17em}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:1px 25px}
+.links button{justify-self:start;text-align:left;font-size:15px;line-height:1.54}
+aside dl{display:grid;grid-template-columns:115px 1fr;line-height:2.33em;margin:14px 0;font-size:14px}
+aside dt{font-weight:600;color:#e8d8b3}aside dd{margin:0}aside p{font-size:13px;line-height:1.87;color:#e1e5df;margin:17px 0}
+aside section{margin:17px 0;border-top:1px solid #ffffff29;padding-top:12px}
+#toast{position:absolute;left:50%;top:14%;transform:translateX(-50%);font-size:15px;text-shadow:0 1px 7px #08100c,0 1px 2px #08100c;letter-spacing:.1em;opacity:0;transition:opacity .2s;white-space:nowrap}
+#toast.show{opacity:1}
+#touch{display:none}#return{visibility:hidden;position:fixed;bottom:0;right:0;width:80px;height:56px;color:transparent}
+.clean #return{visibility:visible}
+@media(max-width:1100px){#hint{bottom:46px;font-size:12px}#tools{gap:14px}}
+@media(max-width:750px),(max-height:500px){
+:root{--space:18px}
+#brand{font-size:18px;letter-spacing:.043em}#brand small{font-size:10px;letter-spacing:.09em;margin-top:4px}
+header{gap:10px;top:15px}nav,#tools{gap:13px;font-size:13px}#drawer{padding-left:12px}
+#where{font-size:18px}#floors{gap:7px;margin:0}#floors button{padding:3px 1px}
+footer{gap:6px;bottom:17px}#hint,#quality,#save,#fullscreen{display:none}
+aside{padding:22px 30px;background:#101b19f7}
+#osm{font-size:9px;bottom:3px}
+}
+@media(max-width:465px){#brand{font-size:17px}#brand small{font-size:9px}nav{gap:10px}#drawer{padding-left:8px}}
+@media(pointer:coarse){
+#hint{display:none}#touch{position:absolute;left:25px;bottom:95px;width:102px;height:102px;border:1px solid #fffb;border-radius:50%;pointer-events:auto;touch-action:none;display:grid;place-items:center;background:#09181529}
+#touch i{width:36px;height:36px;border-radius:50%;background:#fffd;display:block;box-shadow:0 1px 6px #0003}
+}
+</style></head>
+<body>
+<canvas id="view" tabindex="0" aria-label="东南大学李文正图书馆三维漫游"></canvas>
+<div id="ui">
+<header><h1 id="brand">李文正图书馆<small>东南大学　九龙湖校区</small></h1>
+<nav aria-label="移动方式"><button id="walk">行走</button><button id="fly">飞行</button><button id="orbit">环绕</button><button id="drawer" aria-expanded="false">地点</button></nav></header>
+<footer><div id="loc"><p id="where">南广场</p><div id="floors" aria-label="楼层"><button>1F</button><button>2F</button><button>3F</button><button>4F</button><button>5F</button></div></div>
+<div id="hint"><b>W A S D</b>　移动　　 拖动环顾　　 <b>Shift</b>　加速</div>
+<div class="row" id="tools"><button id="evening" title="切换日照和雨后傍晚">入夜</button><button id="quality">精细</button><button id="save">拍照</button><button id="fullscreen">全屏</button><button id="help">操作</button><button id="hide">净屏</button></div></footer>
+<a id="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a>
+<aside id="locations" hidden><div class="row"><h2>到达地点</h2><button class="close">返回</button></div><div id="links"></div></aside>
+<aside id="guide" hidden><div class="row"><h2>漫游操作</h2><button class="close">返回</button></div>
+<dl><dt>拖动鼠标</dt><dd>环顾四周</dd><dt>双击画面</dt><dd>锁定鼠标，Esc 退出</dd>
+<dt>W A S D</dt><dd>前后左右移动</dd><dt>Shift</dt><dd>加速</dd>
+<dt>F</dt><dd>切换行走和飞行</dd><dt>飞行时 E / Q</dt><dd>上升和下降</dd>
+<dt>O</dt><dd>绕图书馆旋转</dd><dt>滚轮</dt><dd>行走时调焦，飞行时前后移动</dd>
+<dt>数字 1 至 5</dt><dd>前往对应楼层</dd><dt>M</dt><dd>选择地点</dd>
+<dt>N</dt><dd>切换晴天和雨后傍晚</dd><dt>H</dt><dd>隐藏或恢复界面</dd><dt>P</dt><dd>保存当前画面</dd>
+<dt>R</dt><dd>回到南广场</dd></dl>
+<p>手机上用左下摇杆移动，拖动画面转向，双指缩放。净屏时轻点右下角即可恢复。</p>
+<section><p>南门上阶进入二楼，穿过中庭后沿主楼梯下到北门。两侧折返楼梯连接五层，东西配楼也能从外阶进入。</p>
+<p>本场景依据校方照片、馆舍功能说明和地图轮廓重建。室内格局、陈设、树木和部分外立面按照片推定，供三维观赏。</p>
+<p>周边数据 © OpenStreetMap contributors · ODbL<br>自然环境与部分材质 Poly Haven · CC0<br>实时引擎 Three.js · MIT</p></section>
+</aside>
+<div id="touch"><i></i></div><output id="toast" aria-live="polite"></output>
+</div>
+<button id="return" aria-label="恢复界面"></button>
+<div id="start"><h2>李文正图书馆</h2><output id="status">东南大学　九龙湖校区</output><div id="meter"><i></i></div></div>
+<!--BUNDLE-->
+</body></html>
