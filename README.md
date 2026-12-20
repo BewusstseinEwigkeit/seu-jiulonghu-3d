@@ -1,3 +1,23 @@
+# 东南大学九龙湖校区三维共建
+
+[领取任务](../../issues) · [分工和验收](CONTRIBUTING.md) · [室内精修图](preview/李文正图书馆·全馆预览/展廊·精修.png)
+
+这是独立协作快照。校园初版、全馆 Blender 工程、离线漫游和精修图来自不同制作阶段。主创工作目录不会自动同步。
+
+安装 Git 和 Git LFS 后执行
+
+~~~sh
+git lfs install
+git clone https://github.com/BewusstseinEwigkeit/seu-jiulonghu-3d.git
+cd seu-jiulonghu-3d
+git lfs pull
+git lfs fsck
+~~~
+
+- 直接双击 preview/李文正图书馆·自由漫游.html。若只有几百字节，请先拉取 LFS。
+- 用 Blender 打开 scenes/李文正图书馆·全馆.blend。旧校园沙盘在 preview/九龙湖·东南大学.blend。
+- 首次参与请从 Issues 选一个区域，先阅读 CONTRIBUTING.md。下面保留早期南阶工作流说明。
+- 校园轮廓数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，按 ODbL 1.0 使用。其他来源见 assets 和 sources，保留原署名。
 # 九龙湖 · 李文正图书馆南阶
 
 先看 [昼夜对照页](昼夜对照.html)。拖动分界线可比较同一机位的晴天和雨后。点击机位名称换景，滚轮能放大局部。页面直接读上一级的原图，在本机断网也能打开。移动整个交付时请保留上级图片与本目录的相对位置。
@@ -74,3 +94,4 @@ python tests/verify_release.py
 用 `python studio.py build modules/assemble.py 'scenes/门厅检查.blend' --options 'shots/分区示例.json'` 可创建门厅分区检查副本。保留原场景，示例工程只用于局部建模检查，不负责匹配成片光照。
 
 完整分区清单的 `load_zones` 设为 `"all"` 时加载全部，改成分区名称数组时只加载指定区与公共项。路径相对清单本身。示例只链接南阶的部分集合供独立检查，不会改变源模型。带模拟的场景须先验证缓存。对渲染器无法判定的缓存和外部目录，需要核对所用版本、覆盖帧范围及实际画面，再将其纳入正式任务。
+
